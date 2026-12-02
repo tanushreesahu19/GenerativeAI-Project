@@ -1,0 +1,27 @@
+@"
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+*.sqlite3
+
+# LangGraph runtime files
+.langgraph_api/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

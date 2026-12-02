@@ -1,0 +1,12 @@
+[project]
+name = "openai-n-claude-api-samples"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=1.13.0",
+    "claude-agent-sdk>=0.2.165",
+    "openai>=3.28.0",
+    "python-dotenv>=1.2.4",
+]

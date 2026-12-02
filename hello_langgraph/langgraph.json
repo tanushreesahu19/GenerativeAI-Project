@@ -1,0 +1,9 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent_1": "./hello_agent_1.py:graph",
+    "interest_agent": "./interest_agent.py:graph",
+    "explainer_agent": "./explainer_state.py:graph",
+    "conditional_agent": "./conditional_agent.py:graph"
+  }
+}
